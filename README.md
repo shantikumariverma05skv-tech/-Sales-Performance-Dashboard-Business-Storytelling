@@ -145,3 +145,10 @@ This project aligns with responsibilities of a:
 - Data visualization using matplotlib
 - Dashboard development using Power BI
 - Business storytelling and KPI-driven analysis
+
+---
+
+**Author:** Shanti Kumari Verma  
+**GitHub:** https://github.com/shantikumariverma05skv-tech  
+**LinkedIn:** https://www.linkedin.com/in/shantikumariverma05skv-tech  
+**Role Simulated:** Data Analyst / Business Analyst
